@@ -1,2 +1,4 @@
-# preet-s-project-demo
-This is my first github project.
+# Preet-s-project-demo
+This is my first Github project.
+<br>
+Author :- Preet jain.
