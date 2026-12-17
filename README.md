@@ -6,3 +6,4 @@ Author :- Preet jain.
 this repo help me inmy collage life
 <br>
 hello brother
+my first sem in my college life is going not so much good but at this time i am so glad to having thus kind of my frnd those frnd are so useful my life
